@@ -1,0 +1,2 @@
+NAME      	NAMESPACE 	REVISION	UPDATED                                	STATUS	CHART                       	APP VERSION
+monitoring	monitoring	1       	2026-11-29 21:02:37.619673588 +0100 CET	failed	kube-prometheus-stack-94.2.2	v0.95.2    

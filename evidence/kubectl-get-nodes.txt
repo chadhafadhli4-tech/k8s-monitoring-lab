@@ -1,0 +1,3 @@
+NAME          STATUS   ROLES           AGE     VERSION    INTERNAL-IP      EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION       CONTAINER-RUNTIME
+master-node   Ready    control-plane   7d12h   v1.30.14   192.168.234.10   <none>        Ubuntu 24.04.3 LTS   7.0.0-38-generic     containerd://2.3.5
+ubuntu        Ready    <none>          7d12h   v1.30.14   192.168.234.11   <none>        Ubuntu 20.04.6 LTS   5.15.0-139-generic   containerd://1.7.24

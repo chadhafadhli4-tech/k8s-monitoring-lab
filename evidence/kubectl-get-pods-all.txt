@@ -1,0 +1,23 @@
+NAMESPACE              NAME                                                   READY   STATUS    RESTARTS         AGE     IP               NODE          NOMINATED NODE   READINESS GATES
+default                mongodb-74cdcfbcb5-hd5v8                               1/1     Running   7 (36m ago)      7d12h   10.244.1.171     ubuntu        <none>           <none>
+default                queue                                                  1/1     Running   1 (36m ago)      11h     10.244.1.178     ubuntu        <none>           <none>
+default                webapp-864ddfdb-cblm7                                  1/1     Running   7 (36m ago)      7d12h   10.244.1.173     ubuntu        <none>           <none>
+default                webapp-864ddfdb-zxwzq                                  1/1     Running   7 (36m ago)      7d12h   10.244.1.174     ubuntu        <none>           <none>
+kube-flannel           kube-flannel-ds-h6966                                  1/1     Running   7 (37m ago)      7d12h   192.168.234.10   master-node   <none>           <none>
+kube-flannel           kube-flannel-ds-trt44                                  1/1     Running   8 (36m ago)      7d12h   192.168.234.11   ubuntu        <none>           <none>
+kube-system            coredns-55cb58b774-pl5hh                               1/1     Running   7 (36m ago)      7d12h   10.244.1.176     ubuntu        <none>           <none>
+kube-system            coredns-55cb58b774-whh9l                               1/1     Running   7 (36m ago)      7d12h   10.244.1.172     ubuntu        <none>           <none>
+kube-system            etcd-master-node                                       1/1     Running   36 (37m ago)     7d12h   192.168.234.10   master-node   <none>           <none>
+kube-system            kube-apiserver-master-node                             1/1     Running   35 (37m ago)     7d12h   192.168.234.10   master-node   <none>           <none>
+kube-system            kube-controller-manager-master-node                    1/1     Running   23 (6m16s ago)   7d12h   192.168.234.10   master-node   <none>           <none>
+kube-system            kube-proxy-8b95b                                       1/1     Running   6 (36m ago)      7d      192.168.234.11   ubuntu        <none>           <none>
+kube-system            kube-proxy-r9s2l                                       1/1     Running   5 (37m ago)      7d12h   192.168.234.10   master-node   <none>           <none>
+kube-system            kube-scheduler-master-node                             1/1     Running   23 (6m16s ago)   7d12h   192.168.234.10   master-node   <none>           <none>
+kubernetes-dashboard   dashboard-metrics-scraper-795895d745-28kb4             1/1     Running   7 (36m ago)      7d11h   10.244.1.177     ubuntu        <none>           <none>
+kubernetes-dashboard   kubernetes-dashboard-56cf4b97c5-wv5rw                  1/1     Running   7 (36m ago)      7d11h   10.244.1.179     ubuntu        <none>           <none>
+monitoring             monitoring-grafana-7689f67dd9-qbftw                    3/3     Running   7 (36m ago)      12h     10.244.1.170     ubuntu        <none>           <none>
+monitoring             monitoring-kube-prometheus-operator-57c56f6696-vzcgd   1/1     Running   7 (36m ago)      7d12h   10.244.1.175     ubuntu        <none>           <none>
+monitoring             monitoring-kube-state-metrics-79787bdb68-fdn8c         1/1     Running   9 (11h ago)      7d12h   10.244.1.180     ubuntu        <none>           <none>
+monitoring             monitoring-prometheus-node-exporter-c266r              1/1     Running   7 (36m ago)      7d12h   192.168.234.11   ubuntu        <none>           <none>
+monitoring             monitoring-prometheus-node-exporter-fg868              0/1     Evicted   0                91s     <none>           master-node   <none>           <none>
+monitoring             prometheus-monitoring-kube-prometheus-prometheus-0     2/2     Running   6 (36m ago)      12h     10.244.1.169     ubuntu        <none>           <none>

@@ -1,0 +1,12 @@
+USER-SUPPLIED VALUES:
+alertmanager:
+  enabled: false
+grafana:
+  adminPassword: CHANGE_ME
+  service:
+    nodePort: 30300
+    type: NodePort
+prometheus:
+  service:
+    nodePort: 30900
+    type: NodePort

@@ -1,0 +1,8 @@
+# Ne jamais publier
+*.token
+*secret*
+*.key
+*.pem
+admin.conf
+backup-*/
+.kube/
